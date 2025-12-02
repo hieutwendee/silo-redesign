@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* Custom Theme Configuration for Tailwind v4 */
+@theme {
+  /* Font Families */
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+
+  /* Brand Colors */
+  --color-brand-50: #f0fdfa;
+  --color-brand-100: #ccfbf1;
+  --color-brand-200: #99f6e4;
+  --color-brand-500: #3b82f6; /* Bright Blue */
+  --color-brand-600: #2563eb; /* Standard Blue */
+  --color-brand-900: #1e3a8a; /* Deep Blue */
+
+  /* Confetti Animation */
+  --animate-confetti: confetti 1s ease-out forwards;
+
+  @keyframes confetti {
+    0% { 
+      transform: translate(-50%, -50%) scale(0); 
+      opacity: 1;
+    }
+    100% { 
+      transform: translate(var(--tw-translate-x), var(--tw-translate-y)) scale(1); 
+      opacity: 0;
+    }
+  }
+}
+
+/* Base Styles */
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar for token list */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
